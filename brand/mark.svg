@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Hybrid Yaksa Network mark</title>
+  <desc id="desc">Abstract geometric H mark formed by two connected paths.</desc>
+  <defs>
+    <linearGradient id="g" x1="64" y1="48" x2="448" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="#0B1020"/>
+  <path d="M132 132v248M380 132v248M132 256h248" fill="none" stroke="url(#g)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="132" cy="132" r="24" fill="#F8FAFC"/>
+  <circle cx="380" cy="380" r="24" fill="#F8FAFC"/>
+</svg>
