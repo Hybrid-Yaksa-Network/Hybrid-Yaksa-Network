@@ -1,0 +1,10 @@
+# Markdownlint configuration.
+# Keep useful checks enabled while allowing GitHub-flavored HTML and templates.
+config:
+  default: true
+  MD013: false # Long prose and tables are acceptable in documentation.
+  MD022: false # GitHub issue templates use compact prompt sections.
+  MD032: false # Lists in templates may directly follow prompt labels.
+  MD033: false # README uses limited HTML for GitHub presentation.
+  MD036: false # Emphasis can be used as a short label.
+  MD041: false # Pull request templates may start with a section heading.
